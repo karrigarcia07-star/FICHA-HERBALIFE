@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ficha de Cliente Herbalife Nutrición</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; max-width: 700px; }
+    h2, h3 { color: #2F6F4E; }
+    label { font-weight: bold; }
+    input, textarea, select { width: 100%; padding: 8px; margin-top: 4px; margin-bottom: 15px; box-sizing: border-box; }
+    button { background: #2F6F4E; color: white; border: none; padding: 10px 20px; font-size: 1em; cursor: pointer; }
+    button:hover { background: #246338; }
+    small { color: #555; }
+  </style>
+</head>
+<body>
+  <form id="formHerbalife">
+    <h2>HERBALIFE NUTRICIÓN - FICHA DE CLIENTE</h2>
+
+    <label for="nombre">NOMBRE Y APELLIDOS:</label>
+    <input type="text" id="nombre" name="nombre" required>
+
+    <label for="direccion">DIRECCIÓN:</label>
+    <input type="text" id="direccion" name="direccion" required>
+
+    <label for="poblacion">POBLACIÓN:</label>
+    <input type="text" id="poblacion" name="poblacion" required>
+
+    <label for="cp">C.P:</label>
+    <input type="text" id="cp" name="cp" required pattern="\d{5}" title="Introduce un código postal de 5 dígitos">
+
+    <label for="fecha_nac">FECHA DE NACIMIENTO:</label>
+    <input type="date" id="fecha_nac" name="fecha_nac" required>
+
+    <label for="edad">EDAD:</label>
+    <input type="number" id="edad" name="edad" min="0" max="120" required>
+
+    <label for="telefonos">TELÉFONOS:</label>
+    <input type="tel" id="telefonos" name="telefonos" required>
+
+    <label for="email">EMAIL:</label>
+    <input type="email" id="email" name="email" required>
+
+    <h3>HÁBITOS ALIMENTICIOS (RELLENAR HORARIO Y COMIDAS)</h3>
+
+    <label for="desayuno">DESAYUNO:</label>
+    <textarea id="desayuno" name="desayuno" rows="2" required></textarea>
+
+    <label for="media_manana">MEDIA MAÑANA:</label>
+    <textarea id="media_manana" name="media_manana" rows="2" required></textarea>
+
+    <label for="comida">COMIDA:</label>
+    <textarea id="comida" name="comida" rows="2" required></textarea>
+
+    <label for="merienda">MERIENDA:</label>
+    <textarea id="merienda" name="merienda" rows="2" required></textarea>
+
+    <label for="cena">CENA:</label>
+    <textarea id="cena" name="cena" rows="2" required></textarea>
+
+    <h3>Cuestionario</h3>
+
+    <label>1. ¿COME FRUTA Y VERDURA A DIARIO?</label>
+    <input type="radio" id="fruta_si" name="fruta" value="Sí" required><label for="fruta_si">Sí</label>
+    <input type="radio" id="fruta_no" name="fruta" value="No"><label for="fruta_no">No</label>
+
+    <label for="piezas">¿Cuántas piezas al día?</label>
+    <input type="number" id="piezas" name="piezas" min="0" placeholder="Si respondió sí...">
+    <small>(Para Multivitamínico)</small>
+
+    <label for="pescado">2. ¿CUÁNTAS VECES COME PESCADO A LA SEMANA?</label>
+    <input type="number" id="pescado" name="pescado" min="0">
+    <small>(Para Herbalifeline omega 3)</small>
+
+    <label for="agua">3. ¿CUÁNTA AGUA BEBE AL DÍA? (Litros)</label>
+    <input type="number" step="0.1" id="agua" name="agua" min="0">
+    <small>(1 litro por cada 25 kg de peso)</small>
+
+    <label>4. ¿PUEDE TOMAR BEBIDAS EXCITANTES (Cafés, cocacolas...)?</label>
+    <input type="radio" id="bebidas_si" name="bebidas_exc" value="Sí" required><label for="bebidas_si">Sí</label>
+    <input type="radio" id="bebidas_no" name="bebidas_exc" value="No"><label for="bebidas_no">No</label>
+
+    <label>5. ¿TIENE PROBLEMAS PARA DORMIR?</label>
+    <input type="radio" id="sueño_si" name="problemas_suenio" value="Sí" required><label for="sueño_si">Sí</label>
+    <input type="radio" id="sueño_no" name="problemas_suenio" value="No"><label for="sueño_no">No</label>
+    <small>(Re: guaraná)</small>
+
+    <label for="frecuencia_vientre">6. ¿CON QUÉ FRECUENCIA VA A HACER DE VIENTRE?</label>
+    <textarea id="frecuencia_vientre" name="frecuencia_vientre" rows="2"></textarea>
+    <small>(Re: aloe vera y fibra)</small>
+
+    <label>7. ¿TIENE LAS DIGESTIONES PESADAS, O ALGÚN PROBLEMA DIGESTIVO?</label>
+    <input type="radio" id="digestiones_si" name="digestiones_pesadas" value="Sí" required><label for="digestiones_si">Sí</label>
+    <input type="radio" id="digestiones_no" name="digestiones_pesadas" value="No"><label for="digestiones_no">No</label>
+    <small>(Re: Aloe vera)</small>
+
+    <label>8. ¿ESTÁS CANSADO EN ALGÚN MOMENTO DEL DÍA?</label>
+    <input type="radio" id="cansancio_si" name="cansancio" value="Sí" required><label for="cansancio_si">Sí</label>
+    <input type="radio" id="cansancio_no" name="cansancio" value="No"><label for="cansancio_no">No</label>
+    <small>(Re: batidos- 1er y guaraná)</small>
+
+    <label for="actividad_fisica">9. ¿REALIZA ALGUNA ACTIVIDAD FÍSICA?</label>
+    <textarea id="actividad_fisica" name="actividad_fisica" rows="2"></textarea>
+
+    <label for="restriccion_alimentaria">10. ¿TIENE ALGUNA RESTRICCIÓN ALIMENTARIA?</label>
+    <textarea id="restriccion_alimentaria" name="restriccion_alimentaria" rows="2"></textarea>
+    <small>(El batido tiene proteína de soja, hay uno especial. Sin soja lactosa ni gluten)</small>
+
+    <label for="medicacion">11. ¿TOMAS MEDICACIÓN? ¿PARA QUÉ?</label>
+    <textarea id="medicacion" name="medicacion" rows="2"></textarea>
+
+    <small>*Para personas con diabetes batido de vainilla, fresa o frutas tropicales*</small><br><br>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <script>
+    // Aquí un ejemplo básico para evitar enviar formulario si no está válido
+    document.getElementById('formHerbalife').addEventListener('submit', function(event) {
+      if(!this.checkValidity()) {
+        event.preventDefault(); // evitar envío
+        alert('Por favor, rellena todos los campos obligatorios correctamente.');
+      } else {
+        event.preventDefault(); // Por defecto evito enviar para mostrar datos en consola
+        // Aquí podrías hacer un envío manual con fetch o usar un formulario "real"
+        alert('Formulario válido! Aquí podrías enviar los datos.');
+        // Ejemplo mostrar datos
+        const formData = new FormData(this);
+        for(let [key, value] of formData.entries()) {
+          console.log(`${key}: ${value}`);
+        }
+      }
+    });
+  </script>
+</body>
+</html>
+ 
+
